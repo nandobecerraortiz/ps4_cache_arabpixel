@@ -56,7 +56,7 @@ function CheckFW() {
                     return toRemove.indexOf(id) === -1;
                 });
                 elementsToHide.push(
-                    'initial-screen', 'henSelection',
+                    'initial-screen', 'henSelection', 'exploitActions',
                     'autoJbContainer', 'successRate', 'bareboneJBOption', 'chooseExploitChain'
                 );
 
@@ -80,6 +80,7 @@ function CheckFW() {
         else if (/Macintosh/.test(userAgent)) user.platform = 'MacOS';
         else if (/Windows/.test(userAgent)) user.platform = 'Windows';
         else if (/Linux/.test(userAgent)) user.platform = 'Linux';
+        else if (/PlayStation 5/.test(userAgent)) user.platform = 'PlayStation 5';
 
         // Restore previously selected firmware for external-device (phone/PC) usage
         if (user.ps4Fw && ui.ps4FwSelect) ui.ps4FwSelect.value = user.ps4Fw;
@@ -103,7 +104,7 @@ function CheckFW() {
                 return toRemove2.indexOf(id) === -1;
             });
             elementsToHide.push(
-                'initial-screen', 'henSelection', 'autoJbContainer', 'successRate',
+                'initial-screen', 'henSelection', 'exploitActions', 'autoJbContainer', 'successRate',
                 'bareboneJBOption', 'chooseExploitChain', 'layouts', 'layout', 'theme', 'autoJbOption'
             );
 
@@ -193,4 +194,5 @@ function updateExploitChainVisibility(fwVersion) {
     toggleVisibility('bpfDoubleFreeExp',      isChainSupported(EXPLOIT_CHAINS.BPF_DOUBLE_FREE, fwNum));
     toggleVisibility('slopkitAfterglowExp',   isChainSupported(EXPLOIT_CHAINS.SLOPKIT_AFTERGLOW, fwNum));
     toggleVisibility('wobkotLapseExp',        isChainSupported(EXPLOIT_CHAINS.WOBKOT_LAPSE, fwNum));
+    toggleVisibility('wobkotAfterglowExp',    isChainSupported(EXPLOIT_CHAINS.WOBKOT_AFTERGLOW, fwNum));
 }
