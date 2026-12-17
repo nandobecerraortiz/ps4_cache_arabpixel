@@ -27,6 +27,7 @@ function CheckFW() {
             var major = dotIndex !== -1 ? fwVersion.substring(0, dotIndex) : fwVersion;
             if (user.ps4Fw >= 4.50 && user.ps4Fw <= 5.07) major = '450-507';
             if (user.ps4Fw == 14.00 || user.ps4Fw == 14.02) major = '140x';
+            if (user.ps4Fw == 14.04) major = '1404';
             var el = document.getElementById('fw' + major);
             if (el) el.classList.add('fwSelected');
 
@@ -183,6 +184,8 @@ function updateExploitChainVisibility(fwVersion) {
         ui.exploitChainLabel.textContent = getChainLabel(user.exploitChain);
     }
 
+    // show all exploits in devMode
+    if (devMode) return;
     toggleVisibility('modularLapseExp',                 isChainSupported(EXPLOIT_CHAINS.PSFREE_MODULAR, fwNum));
     toggleVisibility('bundleLapseExp',                  isChainSupported(EXPLOIT_CHAINS.PSFREE_BUNDLE, fwNum));
     toggleVisibility('badHoistExp',                     isChainSupported(EXPLOIT_CHAINS.BADHOIST, fwNum));
@@ -196,4 +199,5 @@ function updateExploitChainVisibility(fwVersion) {
     toggleVisibility('wobkotLapseExp',                  isChainSupported(EXPLOIT_CHAINS.WOBKOT_LAPSE, fwNum));
     toggleVisibility('wobkotAfterglowExp',              isChainSupported(EXPLOIT_CHAINS.WOBKOT_AFTERGLOW, fwNum));
     toggleVisibility('cssFontFaceAfterglow6xxExp',      isChainSupported(EXPLOIT_CHAINS.CSSFONTFACE_AFTERGLOW_6XX, fwNum));
+    toggleVisibility('slopkitBlackpoolExp',             isChainSupported(EXPLOIT_CHAINS.SLOPKIT_BLACKPOOL, fwNum));
 }
