@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v2.4
-# Generated on 2026-12-25
+# v2.5
+# Generated on 2026-12-31
 
 CACHE:
 ../../../
@@ -24,6 +24,7 @@ CACHE:
 ../../../includes/js/utilities.js
 ../../../includes/js/languages/ar.js
 ../../../includes/js/languages/en.js
+../../../includes/js/languages/it.js
 ../../../includes/js/languages/de.js
 ../../../includes/js/languages/tr.js
 ../../../includes/js/languages/zh-cn.js
@@ -34,6 +35,7 @@ CACHE:
 ../../../includes/js/languages/vi-vn.js
 ../../../includes/js/languages/idn.js
 ../../../includes/js/languages/ja.js
+../../../includes/js/languages/fr.js
 ../../../includes/js/languages/pl.js
 ../../../includes/js/languages/sk.js
 ../../../includes/js/deliverPayload.js
@@ -46,7 +48,6 @@ CACHE:
 ../../../includes/payloads/Bins/ps4-enable-updates.bin
 ../../../includes/payloads/Bins/ps4-ftp.bin
 ../../../includes/payloads/Bins/ps4-history-blocker.bin
-../../../includes/payloads/Bins/ps4-permanent-uart.bin
 ../../../includes/payloads/Bins/ps4-restore.bin
 ../../../includes/payloads/Bins/db-rebuilder-v0.2.bin
 ../../../includes/payloads/Bins/ps4-websrv.bin
@@ -73,6 +74,10 @@ CACHE:
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
 ../../../includes/css/colors/catppuccino.css
+../../../includes/css/colors/noir.css
+../../../includes/css/colors/crimson.css
+../../../includes/css/colors/matrix.css
+../../../includes/css/colors/white.css
 ../../../includes/assets/icons/cat-paw-btns.svg
 ../../../includes/assets/icons/cat-paw.svg
 ../../../includes/assets/icons/peeking-cat.svg

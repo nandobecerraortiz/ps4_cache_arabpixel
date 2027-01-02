@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v4
-# Generated on 2026-11-21
+# v5
+# Generated on 2026-12-31
 
 CACHE:
 ../../../
@@ -15,6 +15,10 @@ CACHE:
 ../../../includes/css/colors/catppuccino.css
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
+../../../includes/css/colors/noir.css
+../../../includes/css/colors/crimson.css
+../../../includes/css/colors/matrix.css
+../../../includes/css/colors/white.css
 ../../../includes/css/layouts/compact.css
 ../../../includes/css/layouts/index.css
 ../../../includes/js/HENs.js
@@ -35,6 +39,7 @@ CACHE:
 ../../../includes/js/utilities.js
 ../../../includes/js/languages/ar.js
 ../../../includes/js/languages/en.js
+../../../includes/js/languages/it.js
 ../../../includes/js/languages/de.js
 ../../../includes/js/languages/es.js
 ../../../includes/js/languages/fa.js
@@ -45,6 +50,7 @@ CACHE:
 ../../../includes/js/languages/vi-vn.js
 ../../../includes/js/languages/idn.js
 ../../../includes/js/languages/ja.js
+../../../includes/js/languages/fr.js
 ../../../includes/js/languages/pl.js
 ../../../includes/js/languages/sk.js
 ../../../includes/js/deliverPayload.js

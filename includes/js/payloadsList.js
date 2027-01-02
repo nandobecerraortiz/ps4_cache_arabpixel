@@ -99,7 +99,7 @@ var payloadsList = [
     specificFW: "4.73 - latest",
     category: "tools",
     src: payloadsPath + "ps4-websrv.bin",
-    needsPayloadLoader: true,
+    needsPayloadLoader: true
   },
   {
     id: "NpFakeSignin",
@@ -168,11 +168,31 @@ var payloadsList = [
     src: payloadsPath + "ps4-app2usb.bin"
   },
   {
+    id: "user-update-unblock",
+    name: "Unblock app patches modification",
+    author: "TheVorkMan",
+    description: "Unblocks app update patch modification. Can be used if other something had blocked updates for all or separate titles.",
+    specificFW: "4.73 - latest",
+    category: "tools",
+    src: payloadsPath + "user-update-unblock.bin",
+    requiresInternet: true
+  },
+  {
+    id: "user-update-block",
+    name: "Block app patches modification",
+    author: "TheVorkMan",
+    description: "Makes update patch modification for all apps impossible. Useful for blocking automatic app updates from PSN without setting NP enviroment.<br><strong>But makes any patch installation or removal impossible unless unblocked afterwards, including an installation through Package Installer!</strong>",
+    specificFW: "4.73 - latest",
+    category: "tools",
+    src: payloadsPath + "user-update-block.bin",
+    requiresInternet: true
+  },
+  {
     id: "Linux512mb",
     name: "Linux Loader 512MB (recommended)",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Recommended - it works stable on latest kernels with Dynamic VRAM (GTT) <br>Allocates 512MB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-512mb.elf",
     needsPayloadLoader: true
@@ -182,7 +202,7 @@ var payloadsList = [
     name: "Linux Loader 1GB",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 1GB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-1024mb.elf",
     needsPayloadLoader: true
@@ -192,7 +212,7 @@ var payloadsList = [
     name: "Linux Loader 2GB",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 2GB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-2048mb.elf",
     needsPayloadLoader: true,
@@ -203,7 +223,7 @@ var payloadsList = [
     name: "Linux Loader 2.5GB",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 2.5GB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-2560mb.elf",
     needsPayloadLoader: true,
@@ -214,7 +234,7 @@ var payloadsList = [
     name: "Linux Loader 3GB",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 3GB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-3072mb.elf",
     needsPayloadLoader: true,
@@ -225,7 +245,7 @@ var payloadsList = [
     name: "Linux Loader 4GB",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 4GB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-4096mb.elf",
     needsPayloadLoader: true,
@@ -236,7 +256,7 @@ var payloadsList = [
     name: "Linux Loader 256MB",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 256MB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-256mb.elf",
     needsPayloadLoader: true,
@@ -247,7 +267,7 @@ var payloadsList = [
     name: "Linux Loader 128MB",
     author: "ps4boot<br>ArabPixel, rmux",
     description: "Linux Loader for all consoles. Allocates 128MB VRAM.",
-    specificFW: "5.05, 6.72 - 14.05",
+    specificFW: "5.05, 6.00 - 14.05",
     category: "linux",
     src: linuxPath + "linux-128mb.elf",
     needsPayloadLoader: true,
@@ -261,6 +281,17 @@ var payloadsList = [
     specificFW: "5.05 - 14.05",
     category: "advanced",
     src: payloadsPath + "ps4debug-ng_v1.3.5.bin",
+    requiresInternet: true
+  },
+  {
+    id: "ps4Kstuff",
+    name: "PS4-Kstuff",
+    author: "ItzJokerZz",
+    description: "A library and payload for enabling PS4-HEN's patches as a standalone.<br>Enables kernel crash log",
+    specificFW: "4.74 - latest",
+    category: "advanced",
+    src: payloadsPath + "ps4-kstuff.bin",
+    requiresPayloadServer: true,
     requiresInternet: true
   },
   {
@@ -310,7 +341,8 @@ var payloadsList = [
     description: "Enabled hardware based UART without a kernel patch, persists though updates.",
     specificFW: "4.73 - latest",
     category: "advanced",
-    src: payloadsPath + "ps4-permanent-uart.bin"
+    src: payloadsPath + "ps4-permanent-uart.bin",
+    requiresInternet: true
   },
   {
     id: "RIFRenamer",

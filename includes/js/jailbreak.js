@@ -28,7 +28,8 @@ async function jailbreak() {
   log("Loading: " + payloadPath);
 
   // barebone exploit preferred? go to exploit file
-  if (user.bareboneJB) {
+  // bad hoist requires barebone, I am lazy to fix it to work without it.
+  if (user.bareboneJB || user.exploitChain === EXPLOIT_CHAINS.BADHOIST) {
     window.location.href = testModeUrl("./exploit.html");
     return;
   }
@@ -260,6 +261,8 @@ async function loadSettings() {
     autoJailbreak();
     updateBareboneJB();
     loadExploitChain();
+    updateLockAllCurrentSettings();
+    applySettingsLock();
   } catch (e) {
     alert("Error in loadSettings: " + e.message);
   }
